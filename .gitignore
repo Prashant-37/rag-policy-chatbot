@@ -1,0 +1,13 @@
+# virtual environment
+venv/
+.env
+
+# vector db files
+chroma_db/
+
+# mac stuff
+.DS_Store
+
+# python cache
+__pycache__/
+*.pyc
